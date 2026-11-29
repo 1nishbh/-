@@ -115,7 +115,7 @@ i know you, don’t i?
 
 ## yin-yang
 
-Sometime something happens to us =—      
+Sometime something happens to us —      
 Sometime someone happens to us.     
 
 Sometime nothing happens to us —        
@@ -156,7 +156,7 @@ and sleep forever like an insomniac.
 
 the sky is resting its head on the moon.        
 the earth is tired and wide awake.      
-something deep inside, way beyond, far-far        away—     
+something deep inside, way beyond, far-far away—             
 entirely impersonal or exactly personal—        
 remains  yet to be realized.          
 such is this midnight hour.
@@ -166,8 +166,150 @@ the bones deep inside the skin
 went to sleep second by second.   
 
 thoughts like cattle in a spring meadow     
-graze the prarires of my mind      
+graze the prarires of my time             
 they now for time eternal      
-have forgotton all there was and was not.       
+have mixed all there was and was not.       
 
 
+## birth
+
+the darker hours before the dawn        
+in a mid-fibruary       
+at the turn of a century        
+i came to the earth, crying.        
+
+among so many odds,     
+i was at the disadvantage of language.      
+i would've said then--      
+who are you?        
+let me go,      
+leave me alone..        
+
+my crying misinterpreted        
+a woman weak and emotional      
+clutched me to her chest        
+and she too cried.      
+
+what was she to me      
+and what life she had led       
+i knew nothing of       
+how many tears rolled down before       
+all the history was stamped on my light skin.       
+
+## death
+
+i miss being ill        
+now that i am recovering.
+that dear death has vanished
+waving its hand left and right.     
+
+now the waves of life fold and unfold           
+so, so many of things       
+to be done now      
+all to be undone by death.      
+
+## lovely magic
+
+the magic of love       
+here and now wanes      
+from the breast of hills        
+the river sprang
+now in ocean is forever lost.
+hide and seek, love and lust
+the war has begun
+broken are all the swords.
+
+## alchemist
+
+what alchemy brewed in her eyes     
+the wise and fools dance hypnotized     
+on the loveless street of a deserted town.      
+
+all it might take is a maddening smile      
+faces drowned in grave grief        
+wake from the stony selee and cry--     
+tears from above and from below.        
+
+where else can i find her       
+if not into the lowest of hells     
+or in the golden thrones of heaven      
+all roads thus far have led me to deserts.      
+
+life, o love, death--       
+when should they find me        
+but in an ordinary day      
+when you will have planned something general.       
+
+when from her shimmering eyes, she smiles       
+what else of you could smile back dignified     
+you repent you've cried your whole life     
+beneath her gentle giggle, there too 
+an ocean you must recognize and greet.      
+
+## rumi
+
+"your task is not to seek for love,     
+but to find the barriers you've built against it"       
+            - Rumi      
+
+How many ocean full of love I could give        
+but to bow and recieve an ounce with grace--        
+that i couldn't dare.       
+
+so stiff a heart becomes with ticking        
+it accepts its still fate in haste      
+what it can give it no longer can receive.      
+
+dripping and dripping the well      
+with no name or fame to sell        
+poorer than ever, i bid a farewell.         
+
+
+## A I
+AI doesn't stroll by a farmer's market      
+it doesn't call its mother asking about her day     
+what does it know about being a friend,
+or turning and turning around a pillow to cry?      
+
+AI doesn't avoid a converstaion with his father     
+picking on the bones of the dead       
+it has become tall and has dreams loftier            
+yet it doesn't have a deathbed or any regret.
+
+it never walks among the flowers,
+nor feels the rain upon its face,
+it cannot count the passing hours
+or long for someone's warm embrace.
+
+It has no foes growing older,
+no wife waiting by the door,
+no childhood resting on its shoulder,
+no memories of days before.
+
+when you turn to it for a cure      
+you leave another soul lone     
+what we held a little to share      
+will from our heart slowly be gone.     
+
+## falling stars
+
+death is certain        
+the birth was not certain       
+all that followed the birth,        
+granted many were probable,     
+but none were certain.      
+
+in your third day of the school, 
+you made a life-long friend          
+and few days you had an enemy too
+these were never ascertained.       
+
+losing your mother in an ordinary dary      
+while special surprises you've planned for her      
+were still pending years hence--        
+that for sure, for that day, was not certain.       
+
+days and days built out of unexpected grains        
+have what else but driven us numb            
+we have forgotten how much of life      
+is just circumstatial confused for personal.     
