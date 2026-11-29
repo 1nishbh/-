@@ -282,7 +282,7 @@ it cannot count the passing hours
 or long for someone's warm embrace.
 
 It has no foes growing older,
-no wife waiting by the door,
+no lover waiting by the door,
 no childhood resting on its shoulder,
 no memories of days before.
 
@@ -294,7 +294,7 @@ will from our heart slowly be gone.
 ## falling stars
 
 death is certain        
-the birth was not certain       
+birth was not certain       
 all that followed the birth,        
 granted many were probable,     
 but none were certain.      
