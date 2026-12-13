@@ -1,0 +1,1 @@
+dying man say strange things.
