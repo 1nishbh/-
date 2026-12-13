@@ -180,21 +180,21 @@ i came to the earth, crying.
 
 among so many odds,     
 i was at the disadvantage of language.      
-i would've said then--      
+if not so, i would've said then--      
 who are you?        
-let me go,      
-leave me alone..        
+go away,      
+leave me alone...               
 
 my crying misinterpreted        
-a woman weak and emotional      
+she, weak and emotional,      
 clutched me to her chest        
 and she too cried.      
 
 what was she to me      
 and what life she had led       
-i knew nothing of       
-how many tears rolled down before       
-all the history was stamped on my light skin.       
+i knew nothing of then.     
+now years into life have piled      
+i know something new of tears.   
 
 ## death
 
@@ -225,9 +225,9 @@ what alchemy brewed in her eyes
 the wise and fools dance hypnotized     
 on the loveless street of a deserted town.      
 
-all it might take is a maddening smile      
+all it takes is a maddening smile      
 faces drowned in grave grief        
-wake from the stony selee and cry--     
+wake from the stony sleep and cry--     
 tears from above and from below.        
 
 where else can i find her       
@@ -238,7 +238,7 @@ all roads thus far have led me to deserts.
 life, o love, death--       
 when should they find me        
 but in an ordinary day      
-when you will have planned something general.       
+when i will have planned something ordinary.       
 
 when from her shimmering eyes, she smiles       
 what else of you could smile back dignified     
@@ -301,7 +301,7 @@ but none were certain.
 
 in your third day of the school, 
 you made a life-long friend          
-and few days you had an enemy too
+and few days later you had an enemy too
 these were never ascertained.       
 
 losing your mother in an ordinary dary      
@@ -313,3 +313,199 @@ days and days built out of unexpected grains
 have what else but driven us numb            
 we have forgotten how much of life      
 is just circumstatial confused for personal.     
+
+## **500 Nights of Winter**
+
+Oh, not every day brings sunshine.
+Some drag along the cacophonies of midnight.
+Others never make it up to the day —
+As if they have stepped into a canal like a debauchee on his way home.
+
+
+Nights so drunk on devils’ blood —
+That in their intoxication —
+They come with shovels and spades
+And dig deep into our skin and take our bones apart —
+And stare and laugh at the profound nakedness of our existence.
+There are several such nights.
+Some are starry and some are not.
+And not all eyes meet the stars.
+There are several such nights —
+Within us and without us.
+
+
+Sometimes they come with luggage of laughter.
+Greedy nights do not even share an iota of it.
+They just sit there by a bonfire —
+And giggle at our insomniac thoughts.
+
+# **Life in Suspension**
+
+There wait fortune and love,   
+Reverence and happiness,   
+Just for you   
+In a time distant and space different.
+
+All the things —   
+For which your thoughts keep the god alive,   
+For which you trade all of the present moments,   
+For which you remain tolerant of injustice and absurd.
+
+Of course, all such devotions will bring you a reward.   
+Because all you wanted will wait for your arrival   
+In a time distant and space different.
+
+But what if,   
+In one balmy summer afternoon,   
+You should die?   
+For a mortal you are as all men should be.
+
+All those things you wished and aspired for   
+Will still wait for you,   
+For things are still as all things should be —   
+Until you put them into motion.
+
+All these things you —   
+Wanted and do not wanted —   
+Attracted and repelled —   
+Pulled closer and pushed further —   
+When you reach farther from life and closer to death.
+
+All things will wait for you.   
+But what if,   
+In one balmy summer afternoon,   
+You should die?   
+For you are as mortal as any man can be.        
+
+
+# **500 Nights of Winter**
+
+Oh, not every day brings sunshine.
+Some drag along the cacophonies of midnight.
+Others never make it up to the day —
+As if they have stepped into a canal like a debauchee on his way home.
+
+
+Nights so drunk on devils’ blood —
+That in their intoxication —
+They come with shovels and spades
+And dig deep into our skin and take our bones apart —
+And stare and laugh at the profound nakedness of our existence.
+There are several such nights.
+Some are starry and some are not.
+And not all eyes meet the stars.
+There are several such nights —
+Within us and without us.
+
+
+Sometimes they come with luggage of laughter.
+Greedy nights do not even share an iota of it.
+They just sit there by a bonfire —
+And giggle at our insomniac thoughts.
+
+# **Leisure Lullabies**
+
+How I sat down,
+Gulped down coffee,
+And silenced the cacophony in my mind —
+Gazing at the hands clasped together and minds oblivious of all —
+As if death is the only devil that devours their intimacy.
+
+
+How I embarked on to produce and collect wealth,
+Strived and starved through the courses of life,
+And thought we become full with the riches —
+Attempting to be happy at once and for all —
+As if someone will sell happiness for our money.
+
+
+How I emptied the cup,
+Engaged my senses,
+And contemplated the flux between existence and extinction —
+Greeting the procession of life with a stupefied smile —
+As if a smile is how the mind pays a heart its debt.
+
+## dressing
+
+in the vast blankness of the sky        
+the moon is dressing white      
+the gentle wind blows low and high      
+and shuffles memories left and right.       
+
+beauty that walks among stars--     
+even that too needs some mirror--       
+come close my darling moon      
+look into the wells of my eyes      
+the tides are due soon.
+
+what fades not with time        
+a veil over the shining eyes        
+blurs all the shimmer before        
+leaves to far from boughs fly.      
+
+come closer my darling, moon     
+before i slip to an eternal sleep
+shine over my dusty lawn        
+in me find all your memories alive.
+
+## rug
+
+time circling round the giant cosmic sphere      
+bestowed many memories upon my numbered days        
+once in several months a chance comes by        
+then only i unfold my rug       
+and greet all that lays underneath.               
+
+a past that is lost in oblivion     
+or dripping drop by drop        
+or is waiting for a sweet, sweep glance     
+oh, time, the healer of all ailments        
+oh, ye, furnace of all elements.        
+
+once in a while, i too, awed, look        
+the changing shadows of the earth       
+knowing one day, it all will end        
+either in fire or on ice.       
+
+## raining tonight
+
+clouds, like snow, hang over the hills      
+thoughts of troubled times walk beside      
+like a dew on a leaf of early spring        
+drops evaporated and the leaf fallen.
+
+the livestock of that poor woman
+grazed and grazed till their stomach ache       
+waiting for their owner return      
+unknown to how few return
+when the fall from a steepy slope.      
+
+as i saw the cattles without the guard      
+i gave them a gentle call       
+they ran their dubious gaze upon me     
+and return to grazing the green field.
+
+the day is walking past us      
+beauty rests at the hilltop        
+where are our guards?       
+forever we can't graze here
+the land will soon be barren. 
+
+## waiting for godot
+something might happen      
+just in case        
+as things had happened before       
+out of blue.        
+
+daring and kind, a being just and devine             
+might greet our sinful deeds 
+or parents in their deathbed        
+with teary eyes will at last apologize.     
+
+in the meantime, to pass lengthy days       
+get a rope and find a tree      
+talk your confusion through passerby        
+adopt ways to be free in a cage.            
+
+
+
