@@ -75,13 +75,30 @@ he raises his head and grins at him.
 
 he doesn't speak. he finishes all there is in the glass and observes the bottom of it turning it at varying angles. he places the glass on the counter top and turns to look at the bench expecting the last of the prostitutes to be there but he sees none. before leaving the boy with the bar and the book, he buys a pack of cigarette. he heads to the bench. he takes his jacket off and places it on the bench and sits on top of it. a night bus passes by nearly hitting two stray dogs which seem to be after something or someone or nothing as such. he lights a cigarette and smokes it. a while later, he stubs the cigarette end into to armrest and puts it in his pocket. he picks up his jacket, puts it on, and heads in the direction where stray dogs went moments earlier. 
 
-a long long long description of the night and his walking scenes till he spots two of the stray dogs or maybe not. he no longer can tell them from any other stray dogs.
+sparse vehicles run on the road. the sidewalks are bare. the trees that divide the road look almost asleep themselves. no birds can be seen around them. some might be asleep in their intricately designed nests. no chirping and no cricketing. no sounds of a man laughing or sobbing or a beggar begging or even no barking of stray dogs at this hour. loudest of all were his footsteps and his hurried breathes as he climbed the slope of the road. a man at last tuning to his own doings in an hour unusual which is always the case -- in the most unusual hours one encounters onself, self almost forgotten or managed to forgotton-- and there is nothing one can do about it as one has to face himself -- with will or withou-- his interiority to be exact -- that etheral, squishy substance he is made of, the darkness of the heart, when the sun is out, when the play is over and the stage is shut and the audience have left, one has nowhere to return but to himself as all the distractions flew one by one. he walks oblivious to all, all there is, that he steps into the tail of a dozing cow. it jerks and turns its sleepy head towards him. it doesn't stand. he steps aside and paces faster. the cow manages to stands on its feet but he has a little bit farther. he looks back at the standing cow. the cow marches slowly. he stares at it. it stops. he takes a right turn. the cow walks lazily forward. after a while, he turns back to grey lights of the roadside. the cow is nowhere to be seen. he look around the street. by the electricity pole, a homeless or a drunk or a thug is trying to get up and manages to stand up firm. the man approaches him.
+
+'i am an astrolger of the night,' the man who just go up says. 'i have found gods and ghosts in this town.' he claims. 'i know your fate too, your face says it blunt'
+he doesn't react. 
+'do you want to know your fate?' the astrologer asks.
+the man nods and chuckles.
+'why not? no charge for you.' 
+'in that case, tell me the fate of anybody.'
+'who's anybody? a fate belongs to a person' the astrologer declares.
+'anybody is a person' he says.
+'a fate is of a specific person' the astrologer insists.
+'then tell me the fate of a specific person'
+'i can only reveal the fate of a person who is infront of my eyes'
+'how does that differ from the fate of anybody's.'
+'everybody have their own fate, own destiny, own begining' the astrolger yells.
+'tell me everybody's fate then' he asks the astrolger.
+'you're taking nonsense,' the astrolger grows angry and returns back to his abode. 
+
+'do you mind telling me how do i reach to the police station?' he asks to the astrologer. astrologer doesn't turn back and doesn't utter a word. he stares the astrolger for a while and moves on without asking again. he changes the direction after walking few steps. shortly he spots the two stray dogs that the night bus almost crushed to pieces earlier or they are any other stray dogs. he indeed can no longer tell them from any other stray dogs. the dogs are still after something. he notices they are chasing a bobcat. the cat evades the dog and steps away from the street towards the field behind the building. the dogs runs straight unknown to where the cat went. 
 
 
 
-then astrologer.
 
-the astrolger says sth.
+
 
 
 cat jumps into a well.
